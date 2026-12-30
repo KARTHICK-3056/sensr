@@ -19,11 +19,9 @@ cd sensr
 
 ### 2. Start the app
 
-**Windows (PowerShell)**
+**Windows**
 
-```powershell
-.\start.ps1
-```
+Double-click `start.bat` in the project folder. Keep the window open while SENSR starts. The first run can take several minutes. Your browser opens automatically when the app is ready. If SENSR is already running, double-clicking the file opens it again.
 
 **macOS or Linux**
 
@@ -38,6 +36,6 @@ On macOS or Linux, you can skip the environment creation and build steps on late
 
 ### 3. Open SENSR
 
-Go to [http://127.0.0.1:8000](http://127.0.0.1:8000). Select **Machines** to review the risk ranking, then open **Inspections** to plan a shift. Press `Ctrl+C` in the terminal to stop the app.
+If your browser does not open, use the address printed in the terminal, usually [http://127.0.0.1:8000](http://127.0.0.1:8000). Select **Machines** to review the risk ranking, then open **Inspections** to plan a shift. Press `Ctrl+C` in the server window to stop the app.
 
 [Dataset on Kaggle](https://www.kaggle.com/datasets/arnabbiswas1/microsoft-azure-predictive-maintenance/versions/3)
