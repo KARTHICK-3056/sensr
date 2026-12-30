@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: sensr
+    runtime: python
+    plan: free
+    buildCommand: bash scripts/build.sh
+    startCommand: python -m uvicorn service.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: NODE_VERSION
+        value: "22.16.0"
+      - key: SENSR_PUBLIC
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: MALLOC_ARENA_MAX
+        value: "2"

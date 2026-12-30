@@ -1,0 +1,10 @@
+{
+  "horizon_hours": 48,
+  "holdout_machines": [6, 23, 46, 58, 77, 91],
+  "train_end": "2015-09-01",
+  "val_end": "2015-11-01",
+  "technician_hours_per_day": 8,
+  "hours_per_inspection": 2,
+  "n_ensemble": 5,
+  "seed": 42
+}

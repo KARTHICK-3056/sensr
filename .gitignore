@@ -1,0 +1,32 @@
+# Local workspaces and credentials
+.venv/
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.pytest_cache/
+*.log
+*.sqlite*
+*.tsbuildinfo
+node_modules/
+dist/
+.tmp/
+tmp/
+.impeccable/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Installed by scripts/prepare.py
+/src/
+/tests/test_acceptance.py
+/data/raw/
+/data/processed/
+/data/samples/
+
+# Generated for each build
+/models/
+/reports/
+/evidence/

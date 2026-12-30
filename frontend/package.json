@@ -1,0 +1,29 @@
+{
+  "name": "sensr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5",
+    "@fontsource-variable/geist-mono": "^5",
+    "react": "^19",
+    "react-dom": "^19",
+    "recharts": "^3",
+    "lucide-react": "^0.577.0",
+    "framer-motion": "^12"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "~5.9.3",
+    "vite": "^7",
+    "@vitejs/plugin-react": "^5",
+    "@tailwindcss/vite": "^4",
+    "tailwindcss": "^4",
+    "playwright": "^1.55.0"
+  }
+}

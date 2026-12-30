@@ -1,0 +1,85 @@
+{
+  "rows": {
+    "telemetry": 876100,
+    "errors": 3919,
+    "maint": 3286,
+    "failures": 761,
+    "machines": 100
+  },
+  "machines": 100,
+  "telemetry_period": [
+    "2015-01-01 06:00:00",
+    "2016-01-01 06:00:00"
+  ],
+  "missing_values": {
+    "telemetry": 0,
+    "errors": 0,
+    "maint": 0,
+    "failures": 0,
+    "machines": 0
+  },
+  "missing_hours_total": 0,
+  "sensor_stats": {
+    "volt": {
+      "count": 876100.0,
+      "mean": 170.78,
+      "std": 15.51,
+      "min": 97.33,
+      "25%": 160.3,
+      "50%": 170.61,
+      "75%": 181.0,
+      "max": 255.12
+    },
+    "rotate": {
+      "count": 876100.0,
+      "mean": 446.61,
+      "std": 52.67,
+      "min": 138.43,
+      "25%": 412.31,
+      "50%": 447.56,
+      "75%": 482.18,
+      "max": 695.02
+    },
+    "pressure": {
+      "count": 876100.0,
+      "mean": 100.86,
+      "std": 11.05,
+      "min": 51.24,
+      "25%": 93.5,
+      "50%": 100.43,
+      "75%": 107.56,
+      "max": 185.95
+    },
+    "vibration": {
+      "count": 876100.0,
+      "mean": 40.39,
+      "std": 5.37,
+      "min": 14.88,
+      "25%": 36.78,
+      "50%": 40.24,
+      "75%": 43.78,
+      "max": 76.79
+    }
+  },
+  "outliers_beyond_4sd": {
+    "volt": 164,
+    "rotate": 234,
+    "pressure": 988,
+    "vibration": 570
+  },
+  "failure_records": 761,
+  "failure_events_machine_time": 719,
+  "failures_by_component": {
+    "comp2": 259,
+    "comp1": 192,
+    "comp4": 179,
+    "comp3": 131
+  },
+  "machines_without_failures": [
+    6,
+    77
+  ],
+  "failures_with_same_timestamp_maintenance": 743,
+  "maintenance_before_telemetry_start": 400,
+  "leakage_note": "Most failures share a timestamp with a replacement record of the same component; features therefore only use maintenance strictly before the prediction time."
+}

@@ -1,0 +1,31 @@
+feature,source,window,reset_aware,available_at_prediction
+volt_mean_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+volt_std_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+volt_mean_7d,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+rotate_mean_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+rotate_std_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+rotate_mean_7d,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+pressure_mean_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+pressure_std_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+pressure_mean_7d,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+vibration_mean_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+vibration_std_24h,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+vibration_mean_7d,telemetry,"24h / 7d rolling, ends at t-1h",yes,yes
+vib_since_reset_mean,telemetry,"since last maintenance, ends t-1h",yes,yes
+vib_reset_shift,telemetry,24h mean minus since-reset mean,yes,yes
+hours_since_any_maint,maintenance,maintenance strictly before t,defines reset,yes
+error1_24h,error log,"24h count, ends t-1h",no,yes
+error2_24h,error log,"24h count, ends t-1h",no,yes
+error3_24h,error log,"24h count, ends t-1h",no,yes
+error4_24h,error log,"24h count, ends t-1h",no,yes
+error5_24h,error log,"24h count, ends t-1h",no,yes
+comp1_hours_since_replace,maintenance,replacement strictly before t,defines reset,yes
+comp2_hours_since_replace,maintenance,replacement strictly before t,defines reset,yes
+comp3_hours_since_replace,maintenance,replacement strictly before t,defines reset,yes
+comp4_hours_since_replace,maintenance,replacement strictly before t,defines reset,yes
+age,machine register,static,no,yes
+is_model1,machine register,static,no,yes
+is_model2,machine register,static,no,yes
+is_model3,machine register,static,no,yes
+is_model4,machine register,static,no,yes
+maintenance at t / failure records,maintenance / failures,at or after t,-,NO - excluded (post-fault)
